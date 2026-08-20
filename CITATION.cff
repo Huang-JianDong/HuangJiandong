@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "G-PAT: Genomic-Patch Adaptive Transformer for genomic prediction"
+type: software
+version: 1.0.0
+
+authors:
+  - family-names: Huang
+    given-names: Jiandong
+  - family-names: Zhang
+    given-names: Qing
+  - family-names: Xiao
+    given-names: Ling
+
+repository-code: "YOUR_GITHUB_REPOSITORY"
+license: MIT
